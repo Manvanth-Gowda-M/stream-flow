@@ -1,0 +1,6 @@
+{
+  "name": "stream-flow",
+  "version": "1.0.0",
+  "description": "High-performance event-driven data stream processor",
+  "main": "lib/index.js"
+}
