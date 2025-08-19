@@ -4,3 +4,4 @@
 [2025-08-18T06:48:10.000Z] feat: add config support
 [2025-08-18T07:58:07.000Z] fix: fix argument parsing
 [2025-08-19T03:41:37.000Z] fix: handle edge case in input
+[2025-08-19T05:23:30.000Z] feat: add plugin architecture
