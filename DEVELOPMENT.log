@@ -12,3 +12,4 @@
 [2025-08-20T07:20:19.000Z] fix: resolve memory leak
 [2025-08-20T07:50:16.000Z] perf: streamline data processing
 [2025-08-20T08:49:25.000Z] fix: fix race condition
+[2025-08-20T10:06:40.000Z] fix: fix argument parsing
