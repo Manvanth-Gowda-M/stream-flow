@@ -19,3 +19,4 @@
 [2025-08-22T03:38:26.000Z] fix: correct type mismatch
 [2025-08-22T04:40:29.000Z] feat: add validation layer
 [2025-08-25T04:14:35.000Z] chore: update dependencies
+[2025-08-25T04:30:50.000Z] fix: resolve memory leak
