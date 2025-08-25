@@ -24,3 +24,4 @@
 [2025-08-25T07:16:21.000Z] chore: update dependencies
 [2025-08-25T07:53:50.000Z] feat: add config support
 [2025-08-25T09:19:08.000Z] fix: patch security vulnerability
+[2025-08-25T10:00:34.000Z] perf: reduce bundle size
