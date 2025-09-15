@@ -72,3 +72,4 @@
 [2025-09-13T03:49:25.000Z] perf: optimize search algorithm
 [2025-09-15T04:03:54.000Z] feat: add core logic
 [2025-09-15T05:22:54.000Z] feat: add validation layer
+[2025-09-15T05:49:22.000Z] fix: resolve memory leak
