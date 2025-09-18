@@ -94,3 +94,4 @@
 [2025-09-18T06:06:39.000Z] perf: reduce bundle size
 [2025-09-18T06:42:48.000Z] chore: refactor internal structure
 [2025-09-18T08:14:12.000Z] perf: optimize search algorithm
+[2025-09-18T08:52:10.000Z] fix: fix argument parsing
