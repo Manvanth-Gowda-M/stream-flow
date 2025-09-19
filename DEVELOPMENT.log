@@ -98,3 +98,4 @@
 [2025-09-19T03:34:17.000Z] chore: add unit tests
 [2025-09-19T04:48:48.000Z] feat: implement new module
 [2025-09-19T05:45:24.000Z] fix: fix argument parsing
+[2025-09-19T07:22:30.000Z] feat: add plugin architecture
