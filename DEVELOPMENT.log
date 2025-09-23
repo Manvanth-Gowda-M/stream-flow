@@ -107,3 +107,4 @@
 [2025-09-22T06:43:54.000Z] chore: improve documentation
 [2025-09-22T07:39:06.000Z] perf: reduce bundle size
 [2025-09-23T04:19:12.000Z] feat: add core logic
+[2025-09-23T05:24:09.000Z] fix: resolve memory leak
