@@ -122,3 +122,4 @@
 [2025-09-29T04:15:14.000Z] feat: add config support
 [2025-09-29T05:03:13.000Z] fix: handle edge case in input
 [2025-09-29T06:12:16.000Z] feat: add plugin architecture
+[2025-09-29T06:42:21.000Z] perf: optimize memory usage
